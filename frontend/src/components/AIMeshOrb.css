@@ -1,0 +1,6 @@
+.ai-mesh-orb { display:block; filter: drop-shadow(0 0 24px rgba(var(--theme-primary-rgb, 0,255,136),0.45)); }
+/* Position helpers for hero usage */
+.hero-orb {
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; z-index:0;
+}
+.hero-orb .ai-mesh-orb{ opacity:0.9; }
